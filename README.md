@@ -59,6 +59,16 @@ See [Getting started](docs/getting-started.md) for model setup, dictation, files
 
 All three platforms support in-app updates.
 
+### OpenCode Go fork build
+
+The fork publishes an Apple Silicon build from this source in [its Releases](https://github.com/plaguedoc000/learnharness/releases). That build is **unsigned and not notarized**: after downloading, right-click the app and choose **Open**, or clear the quarantine flag yourself:
+
+```sh
+xattr -dr com.apple.quarantine /Applications/LearnHarness.app
+```
+
+Then open **Settings → Providers → Subscription connections → OpenCode Go**, sign in with your OpenCode account, and pick a Go model such as **DeepSeek V4.1 Flash** under **Settings → Models**. The fork's in-app updater points at this fork's releases, not upstream.
+
 ## Your keys, your data
 
 - **Your keys and models.** No LearnHarness subscription or markup. Billing depends on your provider, CLI configuration, subscription, or local setup. The live cost meter estimates known API costs, not subscription, CLI, or custom-endpoint charges.
