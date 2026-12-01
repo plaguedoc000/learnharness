@@ -188,7 +188,9 @@ publish:
   # would be a leak. desktop:dist passes no --publish flag, so builds never
   # upload; publishing happens at release time (GH_TOKEN + --publish).
   - provider: github
-    owner: amosblomqvist
+    # This fork's updater feed. Pointing it at upstream would replace the
+    # OpenCode Go build with a release that lacks the connection.
+    owner: plaguedoc000
     repo: learnharness
     # All three CI jobs contribute assets; only the owner publishes it.
     releaseType: draft
