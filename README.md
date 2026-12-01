@@ -22,6 +22,8 @@ Instead of just giving you an explanation, it uses your answers and thinking to 
 
 ![LearnHarness teaching session](docs/assets/teaching-session.png)
 
+> **Fork note:** This is [plaguedoc000/learnharness](https://github.com/plaguedoc000/learnharness), based on [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness). It adds an **OpenCode Go subscription** connection: sign in with your OpenCode account, then use Go models such as DeepSeek V4.1 Flash in LearnHarness. See [Connect models](docs/getting-started.md#connect-models).
+
 ## How it works
 
 1. **Measure.** Before teaching, the agent finds where your understanding ends on each part the lesson depends on. Your answers, confidence, and thinking show it where to start.
